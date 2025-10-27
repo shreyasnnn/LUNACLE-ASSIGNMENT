@@ -10,11 +10,11 @@ const TabWidget = () => {
   ];
 
   const content = {
-    about: `Hello! I'm Dave, your sales rep here from Salesforce. I've been working at this awesome company for 3 years now.
+    about: `Hello! I'm Shreyas, a software engineering student based in Chikkamagaluru, Karnataka, focused on building user‑centric products with React, TypeScript, and modern backends. I enjoy learning fast, experimenting with new tech, and shipping meaningful solutions.\n\nRecently, I’ve worked on AI‑enabled grading systems, data‑driven frontends, and real‑time apps. Outside coding, I iterate on UX details, performance, and accessibility to make interfaces feel smooth across devices.`,
 
-I was born and raised in Albany, NY & have been living in Santa Carla for the past 10 years my wife Tiffany and my 4 year old twin daughters- Emma and Ella. Both of them are just starting school, so my calender is usually blocked between 9-10 AM. This is a...`,
-    experiences: `I have been working in sales for over 5 years now, starting my career at a small startup before joining Salesforce. My journey has been incredible, working with amazing clients and helping them transform their businesses with our solutions.`,
-    recommended: `I highly recommend checking out "The Sales Acceleration Formula" and joining our weekly product demos. Also, don't miss our upcoming webinar series on cloud solutions and digital transformation strategies.`,
+    experiences: `Highlights:\n• Built ToboGrade AI — a full‑stack automated tobacco leaf grading system using React, FastAPI, and Supabase with image uploads, client‑side preprocessing, history, search, and real‑time dashboards.\n• Implemented TensorFlow‑based classification for multi‑grade predictions with confidence scores; delivered a 95 Lighthouse performance score.\n• Created a data‑driven portfolio in React + Tailwind + TypeScript with atomic design and Storybook; 97 Lighthouse performance.\n• Shipped PingMe — a React Native (Expo) chat app with Firebase auth/storage/DB, Google login, typing indicators, online status, and media uploads.\n• Strengths: React, Tailwind, TypeScript, FastAPI, Supabase, Firebase, Vite, Git/GitHub.`,
+
+    recommended: `Resources I recommend:\n• React & TypeScript patterns — keep components reusable and prop‑driven; document with Storybook for scale.\n• Performance & Accessibility — aim for 95+ Lighthouse, add keyboard support and ARIA on interactive controls.\n• Cloud backends — Supabase/Firebase for auth, storage, and real‑time features to iterate quickly.\n\nIf you'd like to see demos: ToboGrade AI (full‑stack with TensorFlow), Portfolio (atomic design + Storybook), and PingMe (RN + Firebase).`,
   };
 
   return (
